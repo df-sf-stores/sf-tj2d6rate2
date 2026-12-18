@@ -19,7 +19,7 @@ const departments: { key: Department; match: RegExp }[] = [
 ]
 const departmentOf = (c: CollectionCard): Department | null => departments.find((d) => d.match.test(c.name) || d.match.test(c.href))?.key ?? null
 const allProducts = '/collections/all/'
-const bestKind: Department | 'bestseller' = 'bestseller'
+const bestKind: Department | 'featured' = 'featured'
 const isEverything = (c: CollectionCard) => /all/i.test(slugOf(c)) && !departmentOf(c)
 
 /** A department's tall picture for the category cards; the store's own collection picture where the theme has none. */
@@ -33,13 +33,13 @@ const CategoryPicture = ({ kind, collection }: { kind: Department | null; collec
 }
 
 /** A section's square poster beside its products. */
-const Poster = ({ kind }: { kind: Department | 'bestseller' }) => {
+const Poster = ({ kind }: { kind: Department | 'featured' }) => {
   const sizes = '(min-width: 900px) 20vw, 100vw'
   if (kind === 'mobiles') return <ThemeImage src="poster-mobiles.webp" alt="" ratio={1} sizes={sizes} className={styles.posterImage} />
   if (kind === 'cameras') return <ThemeImage src="poster-cameras.webp" alt="" ratio={1} sizes={sizes} className={styles.posterImage} />
   if (kind === 'fashion') return <ThemeImage src="poster-fashion.webp" alt="" ratio={1} sizes={sizes} className={styles.posterImage} />
   if (kind === 'accessories') return <ThemeImage src="poster-accessories.webp" alt="" ratio={1} sizes={sizes} className={styles.posterImage} />
-  return <ThemeImage src="poster-bestseller.webp" alt="" ratio={1} sizes={sizes} className={styles.posterImage} />
+  return <ThemeImage src="poster-featured.webp" alt="" ratio={1} sizes={sizes} className={styles.posterImage} />
 }
 
 const ArrowIcon = () => (
@@ -85,7 +85,7 @@ const Placeholder = ({ label, count }: { label: string; count: number }) => (
 )
 
 /** A titled row: the poster, then up to four of the products, the poster's side alternating down the page. */
-const Showcase = ({ name, collection, kind, items, busy, flip }: { name: string; collection?: CollectionCard | undefined; kind: Department | 'bestseller'; items: readonly Card[]; busy: boolean; flip: boolean }) => {
+const Showcase = ({ name, collection, kind, items, busy, flip }: { name: string; collection?: CollectionCard | undefined; kind: Department | 'featured'; items: readonly Card[]; busy: boolean; flip: boolean }) => {
   const { t } = useStorefront()
   const href = collection?.href ?? allProducts
   if (!busy && !items.length) return null
