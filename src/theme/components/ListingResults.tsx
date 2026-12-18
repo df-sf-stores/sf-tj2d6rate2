@@ -1,4 +1,4 @@
-import type { Listing } from '@dripfunnel/storefront-core/theme'
+import type { Listing } from '@shopevy/storefront-core/theme'
 import { ShopListing } from './interactive/Filters'
 
 /**

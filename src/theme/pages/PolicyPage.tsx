@@ -1,4 +1,4 @@
-import { Link, useLocation, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useLocation, useStorefront } from '@shopevy/storefront-core/theme'
 import { Breadcrumb } from '../components/Breadcrumb'
 import { HelpPanel } from '../components/HelpPanel'
 import { Layout } from '../components/Layout'

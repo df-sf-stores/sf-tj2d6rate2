@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link, ThemeImage, useCollections, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useCollections, useStorefront } from '@shopevy/storefront-core/theme'
 import { Breadcrumb } from '../components/Breadcrumb'
 import { Layout } from '../components/Layout'
 import styles from '../styles/about.module.css'

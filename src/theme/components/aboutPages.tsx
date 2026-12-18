@@ -1,4 +1,4 @@
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 
 export type AboutKind = 'about' | 'shipping' | 'privacy' | 'terms' | 'returns' | 'billing' | 'cancellation'
 export type AboutEntry = { kind: AboutKind; href: string; label: string }

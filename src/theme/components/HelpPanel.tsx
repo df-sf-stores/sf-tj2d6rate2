@@ -1,4 +1,4 @@
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../styles/policy.module.css'
 
 /** "Still have questions?": the store's own email and phone from Site settings, and the way to the contact page. */

@@ -17,7 +17,7 @@ import {
   type Listing,
   type ProductCard as Card,
   type SortKey,
-} from '@dripfunnel/storefront-core/theme'
+} from '@shopevy/storefront-core/theme'
 import { GridPlaceholder, ProductGrid, savingOf } from '../ProductCard'
 import { Notice } from '../Notice'
 import { Retry } from './Retry'
